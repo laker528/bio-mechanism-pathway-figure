@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- EXAMPLE ARTEFACT: synthetic demo figure rendered by biofig; not a case result and not a measured figure. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="233.6mm" height="178.2mm" viewBox="0 0 1180 900" version="1.1" id="mechanism-figure">
+  <title>EXAMPLE - not a case result: RTK to transcription</title>
+  <desc>Mechanism/pathway figure. Layer structure: Background, Title, Compartments, Relations, Entities, Legend, Footer. Element ids start with ent-/rel-/band-/lg-; data-src attributes hold source ids.</desc>
+  <metadata>{&quot;case_id&quot;: &quot;SELFCHECK-EXAMPLE&quot;, &quot;generator&quot;: &quot;biofig&quot;, &quot;geometry_sha1&quot;: &quot;ac796768927f68de77d72378262da659245e8414&quot;, &quot;sources&quot;: [&quot;S1&quot;, &quot;S2&quot;, &quot;S3&quot;], &quot;spec_sha1&quot;: &quot;028dd29bfd7409872e2b7e06edfc1783fe043778&quot;, &quot;title&quot;: &quot;EXAMPLE - not a case result: RTK to transcription&quot;, &quot;version&quot;: &quot;1.0&quot;}</metadata>
+  <g inkscape:groupmode="layer" inkscape:label="Background" id="layer-background">
+    <rect x="0" y="0" width="1180" height="900" fill="#ffffff"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Title" id="layer-title">
+    <text x="88" y="34" font-size="15.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#1f3b57" font-weight="bold" id="title">EXAMPLE - not a case result: RTK to transcription</text>
+    <text x="88" y="51" font-size="9.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#5a6b7c" id="subtitle">Synthetic demo used only to check that the pipeline runs</text>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Compartments" id="layer-compartments">
+    <rect x="88" y="96" width="1052" height="104" fill="#f7fbff" data-compartment="extracellular" data-kind="extracellular" id="band-extracellular"/>
+    <line x1="88" y1="200" x2="1140" y2="200" fill="none" stroke="#cfd6de" stroke-width="1"/>
+    <text x="96" y="111" font-size="10.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#5a6b7c" font-weight="bold" id="band-label-extracellular">Extracellular space</text>
+    <rect x="88" y="200" width="1052" height="58" fill="#f2ece0" data-compartment="membrane" data-kind="membrane" id="band-membrane"/>
+    <line x1="88" y1="200" x2="1140" y2="200" fill="none" stroke="#a08c6a" stroke-width="2" id="band-membrane-boundary"/>
+    <line x1="88" y1="258" x2="1140" y2="258" fill="none" stroke="#a08c6a" stroke-width="2" id="band-membrane-boundary"/>
+    <circle cx="102" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="115" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="128" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="141" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="154" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="167" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="180" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="193" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="206" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="219" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="232" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="245" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="258" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="271" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="284" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="297" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="310" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="323" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="336" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="349" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="362" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="375" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="388" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="401" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="414" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="427" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="440" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="453" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="466" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="479" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="492" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="505" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="518" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="531" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="544" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="557" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="570" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="583" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="596" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="609" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="622" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="635" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="648" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="661" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="674" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="687" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="700" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="713" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="726" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="739" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="752" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="765" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="778" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="791" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="804" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="817" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="830" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="843" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="856" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="869" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="882" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="895" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="908" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="921" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="934" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="947" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="960" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="973" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="986" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="999" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="1012" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="1025" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="1038" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="1051" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="1064" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="1077" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="1090" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="1103" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="1116" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="1129" cy="205" r="2.1" fill="#cbb68e"/>
+    <circle cx="102" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="115" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="128" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="141" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="154" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="167" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="180" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="193" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="206" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="219" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="232" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="245" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="258" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="271" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="284" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="297" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="310" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="323" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="336" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="349" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="362" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="375" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="388" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="401" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="414" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="427" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="440" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="453" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="466" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="479" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="492" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="505" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="518" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="531" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="544" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="557" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="570" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="583" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="596" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="609" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="622" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="635" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="648" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="661" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="674" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="687" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="700" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="713" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="726" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="739" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="752" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="765" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="778" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="791" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="804" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="817" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="830" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="843" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="856" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="869" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="882" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="895" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="908" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="921" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="934" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="947" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="960" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="973" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="986" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="999" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="1012" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="1025" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="1038" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="1051" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="1064" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="1077" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="1090" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="1103" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="1116" cy="253" r="2.1" fill="#cbb68e"/>
+    <circle cx="1129" cy="253" r="2.1" fill="#cbb68e"/>
+    <text x="96" y="215" font-size="10.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#5a6b7c" font-weight="bold" id="band-label-membrane">Plasma membrane</text>
+    <rect x="88" y="258" width="1052" height="104" fill="#f6f9f2" data-compartment="cytosol" data-kind="cytosol" id="band-cytosol"/>
+    <line x1="88" y1="362" x2="1140" y2="362" fill="none" stroke="#cfd6de" stroke-width="1"/>
+    <text x="96" y="273" font-size="10.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#5a6b7c" font-weight="bold" id="band-label-cytosol">Cytosol</text>
+    <rect x="88" y="362" width="1052" height="156" fill="#f4f1fa" data-compartment="nucleus" data-kind="nucleus" id="band-nucleus"/>
+    <line x1="88" y1="518" x2="1140" y2="518" fill="none" stroke="#cfd6de" stroke-width="1"/>
+    <text x="96" y="377" font-size="10.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#5a6b7c" font-weight="bold" id="band-label-nucleus">Nucleus</text>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Relations" id="layer-edges">
+    <g id="rel-r1" data-from="EGF" data-to="EGFR" data-semantic="binding" data-verb="binds" data-confidence="unspecified" data-src="S1">
+      <polyline points="187,168 187,229 267,229" fill="none" stroke="#33475b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-from="EGF" data-to="EGFR" data-semantic="binding" data-verb="binds" data-confidence="unspecified" data-src="S1" id="rel-r1"/>
+      <rect x="212.72" y="220" width="28.56" height="11" rx="2" fill="#ffffff" id="rel-r1-label-halo"/>
+      <text x="227" y="229" font-size="8.6" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#33475b" data-semantic="binding" id="rel-r1-label">binds</text>
+    </g>
+    <g id="rel-r2" data-from="EGFR" data-to="GRB2" data-semantic="activation" data-verb="recruits" data-confidence="unspecified" data-src="S2">
+      <polyline points="325,271 325,310 405,310" fill="none" stroke="#33475b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-from="EGFR" data-to="GRB2" data-semantic="activation" data-verb="recruits" data-confidence="unspecified" data-src="S2" id="rel-r2"/>
+      <polygon points="405,310 394,314.4 394,305.6" fill="#33475b" stroke="#33475b" stroke-width="0.6" data-head="filled" id="rel-r2-head"/>
+      <rect x="346.9" y="301" width="36.2" height="11" rx="2" fill="#ffffff" id="rel-r2-label-halo"/>
+      <text x="365" y="310" font-size="8.6" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#33475b" data-semantic="activation" id="rel-r2-label">recruits</text>
+    </g>
+    <g id="rel-r3" data-from="GRB2" data-to="SOS" data-semantic="activation" data-verb="recruits" data-confidence="unspecified" data-src="S2">
+      <polyline points="521,310 532,310 532,310 543,310" fill="none" stroke="#33475b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-from="GRB2" data-to="SOS" data-semantic="activation" data-verb="recruits" data-confidence="unspecified" data-src="S2" id="rel-r3"/>
+      <polygon points="543,310 532,314.4 532,305.6" fill="#33475b" stroke="#33475b" stroke-width="0.6" data-head="filled" id="rel-r3-head"/>
+      <rect x="513.9" y="273" width="36.2" height="11" rx="2" fill="#ffffff" id="rel-r3-label-halo"/>
+      <text x="532" y="282" font-size="8.6" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#33475b" data-semantic="activation" id="rel-r3-label">recruits</text>
+    </g>
+    <g id="rel-r4" data-from="SOS" data-to="RAS" data-semantic="activation" data-verb="activates" data-confidence="unspecified" data-src="S2">
+      <polyline points="659,310 670,310 670,310 681,310" fill="none" stroke="#33475b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-from="SOS" data-to="RAS" data-semantic="activation" data-verb="activates" data-confidence="unspecified" data-src="S2" id="rel-r4"/>
+      <polygon points="681,310 670,314.4 670,305.6" fill="#33475b" stroke="#33475b" stroke-width="0.6" data-head="filled" id="rel-r4-head"/>
+      <rect x="649.03" y="273" width="41.94" height="11" rx="2" fill="#ffffff" id="rel-r4-label-halo"/>
+      <text x="670" y="282" font-size="8.6" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#33475b" data-semantic="activation" id="rel-r4-label">activates</text>
+    </g>
+    <g id="rel-r5" data-from="RAS" data-to="ERK" data-semantic="activation" data-verb="activates" data-confidence="unspecified" data-src="S2">
+      <polyline points="797,310 808,310 808,310 819,310" fill="none" stroke="#33475b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-from="RAS" data-to="ERK" data-semantic="activation" data-verb="activates" data-confidence="unspecified" data-src="S2" id="rel-r5"/>
+      <polygon points="819,310 808,314.4 808,305.6" fill="#33475b" stroke="#33475b" stroke-width="0.6" data-head="filled" id="rel-r5-head"/>
+      <rect x="787.03" y="273" width="41.94" height="11" rx="2" fill="#ffffff" id="rel-r5-label-halo"/>
+      <text x="808" y="282" font-size="8.6" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#33475b" data-semantic="activation" id="rel-r5-label">activates</text>
+    </g>
+    <g id="rel-r6" data-from="ERK" data-to="FOS" data-semantic="activation" data-verb="activates" data-confidence="unspecified" data-src="S3">
+      <polyline points="872.5,330 872.5,468 957,468" fill="none" stroke="#33475b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-from="ERK" data-to="FOS" data-semantic="activation" data-verb="activates" data-confidence="unspecified" data-src="S3" id="rel-r6"/>
+      <polygon points="957,468 946,472.4 946,463.6" fill="#33475b" stroke="#33475b" stroke-width="0.6" data-head="filled" id="rel-r6-head"/>
+      <rect x="851.53" y="390" width="41.94" height="11" rx="2" fill="#ffffff" id="rel-r6-label-halo"/>
+      <text x="872.5" y="399" font-size="8.6" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#33475b" data-semantic="activation" id="rel-r6-label">activates</text>
+    </g>
+    <g id="rel-r7" data-from="ERK" data-to="DUSP6" data-semantic="activation" data-verb="upregulates" data-confidence="unspecified" data-src="S3">
+      <polyline points="881.5,330 881.5,412 957,412" fill="none" stroke="#33475b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-from="ERK" data-to="DUSP6" data-semantic="activation" data-verb="upregulates" data-confidence="unspecified" data-src="S3" id="rel-r7"/>
+      <polygon points="957,412 946,416.4 946,407.6" fill="#33475b" stroke="#33475b" stroke-width="0.6" data-head="filled" id="rel-r7-head"/>
+      <rect x="855.03" y="362" width="52.94" height="11" rx="2" fill="#ffffff" id="rel-r7-label-halo"/>
+      <text x="881.5" y="371" font-size="8.6" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#33475b" data-semantic="activation" id="rel-r7-label">upregulates</text>
+    </g>
+    <g id="rel-r8" data-from="DUSP6" data-to="ERK" data-semantic="modification" data-verb="dephosphorylates" data-confidence="unspecified" data-src="S3" data-routing="feedback-return-lane">
+      <polyline points="957,412 915,412 915,270 877,270 877,290" fill="none" stroke="#33475b" stroke-width="1.8" stroke-dasharray="5,3" stroke-linejoin="round" stroke-linecap="round" data-from="DUSP6" data-to="ERK" data-semantic="modification" data-verb="dephosphorylates" data-confidence="unspecified" data-src="S3" data-routing="feedback-return-lane" id="rel-r8"/>
+      <polygon points="877,290 872.6,279 881.4,279" fill="#33475b" stroke="#33475b" stroke-width="0.6" data-head="filled" id="rel-r8-head"/>
+      <circle cx="866" cy="268" r="7.6" fill="#ffffff" stroke="#33475b" stroke-width="1" data-badge="P" id="rel-r8-badge"/>
+    </g>
+    <g id="rel-r8-badge-text">
+      <text x="866" y="271" font-size="8" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#10202e" id="rel-r8-badge-text">P</text>
+    </g>
+    <g id="rel-r8" data-part="label-halo">
+      <rect x="858.06" y="261" width="75.88" height="11" rx="2" fill="#ffffff" id="rel-r8-label-halo"/>
+      <text x="896" y="270" font-size="8.6" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#33475b" data-semantic="modification" id="rel-r8-label">dephosphorylates</text>
+      <text x="919" y="407" font-size="7.8" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#5a6b7c" id="rel-r8-route">feedback</text>
+    </g>
+    <g id="rel-r9" data-from="SPRY" data-to="RAS" data-semantic="inhibition" data-verb="inhibits" data-confidence="unspecified" data-src="S3">
+      <polyline points="245,310 258,310 258,273 739,273 739,290" fill="none" stroke="#33475b" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" data-from="SPRY" data-to="RAS" data-semantic="inhibition" data-verb="inhibits" data-confidence="unspecified" data-src="S3" id="rel-r9"/>
+      <line x1="746" y1="290" x2="732" y2="290" fill="none" stroke="#33475b" stroke-width="2.34" data-head="tbar" id="rel-r9-head"/>
+      <rect x="481.12" y="251" width="34.76" height="11" rx="2" fill="#ffffff" id="rel-r9-label-halo"/>
+      <text x="498.5" y="260" font-size="8.6" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#33475b" data-semantic="inhibition" id="rel-r9-label">inhibits</text>
+    </g>
+    <g id="rel-r10" data-from="EGFR" data-to="EGFR" data-semantic="modification" data-verb="phosphorylates" data-confidence="unspecified" data-src="S2">
+      <polyline points="299.48,187 299.48,165 350.52,165 350.52,187" fill="none" stroke="#33475b" stroke-width="1.8" stroke-dasharray="5,3" stroke-linejoin="round" stroke-linecap="round" data-from="EGFR" data-to="EGFR" data-semantic="modification" data-verb="phosphorylates" data-confidence="unspecified" data-src="S2" id="rel-r10"/>
+      <polygon points="350.52,187 346.12,176 354.92,176" fill="#33475b" stroke="#33475b" stroke-width="0.6" data-head="filled" id="rel-r10-head"/>
+      <circle cx="339.52" cy="165" r="7.6" fill="#ffffff" stroke="#33475b" stroke-width="1" data-badge="P" id="rel-r10-badge"/>
+    </g>
+    <g id="rel-r10-badge-text">
+      <text x="339.52" y="168" font-size="8" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#10202e" id="rel-r10-badge-text">P</text>
+    </g>
+    <g id="rel-r10" data-part="label-halo">
+      <rect x="291.84" y="156" width="66.32" height="11" rx="2" fill="#ffffff" id="rel-r10-label-halo"/>
+      <text x="325" y="165" font-size="8.6" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#33475b" data-semantic="modification" id="rel-r10-label">phosphorylates</text>
+    </g>
+    <polygon points="144,600 133,604.4 133,595.6" fill="#33475b" stroke="#33475b" stroke-width="0.6" data-head="filled" id="lg-activation-010-head"/>
+    <polygon points="144,621 133,625.4 133,616.6" fill="#33475b" stroke="#33475b" stroke-width="0.6" data-head="filled" id="lg-modification-020-head"/>
+    <line x1="144" y1="635" x2="144" y2="649" fill="none" stroke="#33475b" stroke-width="2.34" data-head="tbar" id="lg-inhibition-030-head"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Entities" id="layer-nodes">
+    <g id="ent-EGF" data-kind="protein" data-compartment="extracellular" data-layer="0" data-src="S1">
+      <rect x="129" y="128" width="116" height="40" rx="9" fill="#dce9f7" stroke="#1f3b57" stroke-width="1.4" data-kind="protein" data-compartment="extracellular" data-layer="0" data-src="S1" id="ent-EGF"/>
+      <text x="187" y="152.4" font-size="13" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#10202e" font-style="normal" id="ent-EGF-label">EGF</text>
+      <text x="240" y="139" font-size="7.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="end" fill="#7b8b9a" id="ent-EGF-src">S1</text>
+    </g>
+    <g id="ent-EGFR" data-kind="protein" data-compartment="membrane" data-layer="1" data-src="S1">
+      <rect x="267" y="187" width="116" height="84" rx="8" fill="#e7eef7" stroke="#1f3b57" stroke-width="1.8" data-kind="protein" data-compartment="membrane" data-layer="1" data-src="S1" id="ent-EGFR"/>
+      <rect x="306.5" y="196" width="7" height="66" fill="#7d99b5" id="ent-EGFR-tm1"/>
+      <rect x="321.5" y="196" width="7" height="66" fill="#7d99b5" id="ent-EGFR-tm2"/>
+      <rect x="336.5" y="196" width="7" height="66" fill="#7d99b5" id="ent-EGFR-tm3"/>
+      <text x="325" y="233.4" font-size="13" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#10202e" font-style="normal" id="ent-EGFR-label">EGFR</text>
+      <text x="378" y="198" font-size="7.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="end" fill="#7b8b9a" id="ent-EGFR-src">S1</text>
+    </g>
+    <g id="ent-GRB2" data-kind="protein" data-compartment="cytosol" data-layer="2" data-src="S2">
+      <rect x="405" y="290" width="116" height="40" rx="9" fill="#dce9f7" stroke="#1f3b57" stroke-width="1.4" data-kind="protein" data-compartment="cytosol" data-layer="2" data-src="S2" id="ent-GRB2"/>
+      <text x="463" y="314.4" font-size="13" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#10202e" font-style="normal" id="ent-GRB2-label">GRB2</text>
+      <text x="516" y="301" font-size="7.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="end" fill="#7b8b9a" id="ent-GRB2-src">S2</text>
+    </g>
+    <g id="ent-SOS" data-kind="protein" data-compartment="cytosol" data-layer="3" data-src="S2">
+      <rect x="543" y="290" width="116" height="40" rx="9" fill="#dce9f7" stroke="#1f3b57" stroke-width="1.4" data-kind="protein" data-compartment="cytosol" data-layer="3" data-src="S2" id="ent-SOS"/>
+      <text x="601" y="314.4" font-size="13" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#10202e" font-style="normal" id="ent-SOS-label">SOS1</text>
+      <text x="654" y="301" font-size="7.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="end" fill="#7b8b9a" id="ent-SOS-src">S2</text>
+    </g>
+    <g id="ent-RAS" data-kind="protein" data-compartment="cytosol" data-layer="4" data-src="S2">
+      <rect x="681" y="290" width="116" height="40" rx="9" fill="#dce9f7" stroke="#1f3b57" stroke-width="1.4" data-kind="protein" data-compartment="cytosol" data-layer="4" data-src="S2" id="ent-RAS"/>
+      <text x="739" y="314.4" font-size="13" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#10202e" font-style="normal" id="ent-RAS-label">RAS</text>
+      <text x="792" y="301" font-size="7.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="end" fill="#7b8b9a" id="ent-RAS-src">S2</text>
+    </g>
+    <g id="ent-ERK" data-kind="protein" data-compartment="cytosol" data-layer="5" data-src="S2">
+      <rect x="819" y="290" width="116" height="40" rx="9" fill="#dce9f7" stroke="#1f3b57" stroke-width="1.4" data-kind="protein" data-compartment="cytosol" data-layer="5" data-src="S2" id="ent-ERK"/>
+      <text x="877" y="314.4" font-size="13" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#10202e" font-style="normal" id="ent-ERK-label">ERK1/2</text>
+      <text x="930" y="301" font-size="7.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="end" fill="#7b8b9a" id="ent-ERK-src">S2</text>
+    </g>
+    <g id="ent-FOS" data-kind="gene" data-compartment="nucleus" data-layer="6" data-src="S3">
+      <rect x="957" y="448" width="116" height="40" fill="#e6f3e1" stroke="#1f3b57" stroke-width="1.7" data-kind="gene" data-compartment="nucleus" data-layer="6" data-src="S3" id="ent-FOS"/>
+      <text x="1015" y="472.4" font-size="13" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#10202e" font-style="italic" id="ent-FOS-label">FOS</text>
+      <text x="1068" y="459" font-size="7.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="end" fill="#7b8b9a" id="ent-FOS-src">S3</text>
+    </g>
+    <g id="ent-DUSP6" data-kind="gene" data-compartment="nucleus" data-layer="6" data-src="S3">
+      <rect x="957" y="392" width="116" height="40" fill="#e6f3e1" stroke="#1f3b57" stroke-width="1.7" data-kind="gene" data-compartment="nucleus" data-layer="6" data-src="S3" id="ent-DUSP6"/>
+      <text x="1015" y="416.4" font-size="13" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#10202e" font-style="italic" id="ent-DUSP6-label">DUSP6</text>
+      <text x="1068" y="403" font-size="7.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="end" fill="#7b8b9a" id="ent-DUSP6-src">S3</text>
+    </g>
+    <g id="ent-SPRY" data-kind="protein" data-compartment="cytosol" data-layer="0" data-src="S3">
+      <rect x="129" y="290" width="116" height="40" rx="9" fill="#dce9f7" stroke="#1f3b57" stroke-width="1.4" data-kind="protein" data-compartment="cytosol" data-layer="0" data-src="S3" id="ent-SPRY"/>
+      <text x="187" y="314.4" font-size="13" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#10202e" font-style="normal" id="ent-SPRY-label">SPRY2</text>
+      <text x="240" y="301" font-size="7.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="end" fill="#7b8b9a" id="ent-SPRY-src">S3</text>
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Legend" id="layer-legend">
+    <rect x="88" y="552" width="757.2" height="132" rx="6" fill="#ffffff" stroke="#cfd6de" stroke-width="1" id="legend-box"/>
+    <text x="98" y="568" font-size="10.5" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#1f3b57" font-weight="bold" id="legend-title">Legend</text>
+    <line x1="102" y1="579" x2="144" y2="579" fill="none" stroke="#33475b" stroke-width="1.8" id="lg-binding-000"/>
+    <text x="158" y="582" font-size="9.2" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#22323f" id="lg-text-000">binding / physical association (used as: binds)</text>
+    <line x1="102" y1="600" x2="144" y2="600" fill="none" stroke="#33475b" stroke-width="1.8" id="lg-activation-010"/>
+    <text x="158" y="603" font-size="9.2" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#22323f" id="lg-text-010">activation / promotion (used as: recruits, activates, upregulates)</text>
+    <line x1="102" y1="621" x2="144" y2="621" fill="none" stroke="#33475b" stroke-width="1.8" stroke-dasharray="5,3" id="lg-modification-020"/>
+    <text x="158" y="624" font-size="9.2" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#22323f" id="lg-text-020">post-translational modification (used as: dephosphorylates, phosphorylates)</text>
+    <line x1="102" y1="642" x2="144" y2="642" fill="none" stroke="#33475b" stroke-width="1.8" id="lg-inhibition-030"/>
+    <text x="158" y="645" font-size="9.2" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#22323f" id="lg-text-030">inhibition / repression (used as: inhibits)</text>
+    <rect x="515.86" y="570" width="26" height="14" rx="9" fill="#dce9f7" stroke="#1f3b57" stroke-width="1.2" id="lg-kind-protein-100"/>
+    <text x="569.86" y="582" font-size="9.2" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#22323f" id="lg-text-100">protein (roman, rounded box)</text>
+    <rect x="515.86" y="591" width="26" height="14" fill="#e6f3e1" stroke="#1f3b57" stroke-width="1.2" id="lg-kind-gene-110"/>
+    <text x="569.86" y="603" font-size="9.2" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#22323f" id="lg-text-110">gene (italic, square box)</text>
+    <rect x="517.86" y="611" width="13" height="12" rx="2" fill="#f7fbff" stroke="#cfd6de" stroke-width="0.9" id="lg-comp-120"/>
+    <text x="569.86" y="624" font-size="9.2" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#22323f" id="lg-text-120">Extracellular space</text>
+    <rect x="517.86" y="632" width="13" height="12" rx="2" fill="#f2ece0" stroke="#cfd6de" stroke-width="0.9" id="lg-comp-130"/>
+    <text x="569.86" y="645" font-size="9.2" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#22323f" id="lg-text-130">Plasma membrane</text>
+    <rect x="734.89" y="569" width="13" height="12" rx="2" fill="#f6f9f2" stroke="#cfd6de" stroke-width="0.9" id="lg-comp-200"/>
+    <text x="786.89" y="582" font-size="9.2" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#22323f" id="lg-text-200">Cytosol</text>
+    <rect x="734.89" y="590" width="13" height="12" rx="2" fill="#f4f1fa" stroke="#cfd6de" stroke-width="0.9" id="lg-comp-210"/>
+    <text x="786.89" y="603" font-size="9.2" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#22323f" id="lg-text-210">Nucleus</text>
+    <text x="98" y="678" font-size="8.2" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#5a6b7c" id="legend-note">Geometry, not colour, encodes relation type; colour encodes expression data only.</text>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="Footer" id="layer-footer">
+    <text x="88" y="892" font-size="8" font-family="DejaVu Sans, Liberation Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#8a99a8" id="footer">Editable source: .svg (named layers and ids); exports: .pdf, .png</text>
+  </g>
+</svg>

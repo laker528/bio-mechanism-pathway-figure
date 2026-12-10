@@ -1,0 +1,235 @@
+{
+  "spec_version": "1.0",
+  "case_id": "SELFCHECK-EXAMPLE",
+  "title": "EXAMPLE - not a case result: RTK to transcription",
+  "subtitle": "Synthetic demo used only to check that the pipeline runs",
+  "figure": {
+    "width_px": 1180,
+    "height_px": 900,
+    "dpi_export": 300
+  },
+  "compartments": [
+    {
+      "id": "extracellular",
+      "label": "Extracellular space",
+      "kind": "extracellular",
+      "order": 0
+    },
+    {
+      "id": "membrane",
+      "label": "Plasma membrane",
+      "kind": "membrane",
+      "order": 1
+    },
+    {
+      "id": "cytosol",
+      "label": "Cytosol",
+      "kind": "cytosol",
+      "order": 2
+    },
+    {
+      "id": "nucleus",
+      "label": "Nucleus",
+      "kind": "nucleus",
+      "order": 3
+    }
+  ],
+  "entities": [
+    {
+      "id": "EGF",
+      "label": "EGF",
+      "kind": "protein",
+      "compartment": "extracellular",
+      "evidence": [
+        "S1"
+      ]
+    },
+    {
+      "id": "EGFR",
+      "label": "EGFR",
+      "kind": "protein",
+      "compartment": "membrane",
+      "shape": "receptor_tm",
+      "evidence": [
+        "S1"
+      ]
+    },
+    {
+      "id": "GRB2",
+      "label": "GRB2",
+      "kind": "protein",
+      "compartment": "cytosol",
+      "evidence": [
+        "S2"
+      ]
+    },
+    {
+      "id": "SOS",
+      "label": "SOS1",
+      "kind": "protein",
+      "compartment": "cytosol",
+      "evidence": [
+        "S2"
+      ]
+    },
+    {
+      "id": "RAS",
+      "label": "RAS",
+      "kind": "protein",
+      "compartment": "cytosol",
+      "evidence": [
+        "S2"
+      ]
+    },
+    {
+      "id": "ERK",
+      "label": "ERK1/2",
+      "kind": "protein",
+      "compartment": "cytosol",
+      "evidence": [
+        "S2"
+      ]
+    },
+    {
+      "id": "FOS",
+      "label": "FOS",
+      "kind": "gene",
+      "compartment": "nucleus",
+      "evidence": [
+        "S3"
+      ]
+    },
+    {
+      "id": "DUSP6",
+      "label": "DUSP6",
+      "kind": "gene",
+      "compartment": "nucleus",
+      "evidence": [
+        "S3"
+      ]
+    },
+    {
+      "id": "SPRY",
+      "label": "SPRY2",
+      "kind": "protein",
+      "compartment": "cytosol",
+      "evidence": [
+        "S3"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "source": "EGF",
+      "target": "EGFR",
+      "verb": "binds",
+      "evidence": [
+        "S1"
+      ]
+    },
+    {
+      "id": "r2",
+      "source": "EGFR",
+      "target": "GRB2",
+      "verb": "recruits",
+      "evidence": [
+        "S2"
+      ]
+    },
+    {
+      "id": "r3",
+      "source": "GRB2",
+      "target": "SOS",
+      "verb": "recruits",
+      "evidence": [
+        "S2"
+      ]
+    },
+    {
+      "id": "r4",
+      "source": "SOS",
+      "target": "RAS",
+      "verb": "activates",
+      "evidence": [
+        "S2"
+      ]
+    },
+    {
+      "id": "r5",
+      "source": "RAS",
+      "target": "ERK",
+      "verb": "activates",
+      "evidence": [
+        "S2"
+      ]
+    },
+    {
+      "id": "r6",
+      "source": "ERK",
+      "target": "FOS",
+      "verb": "activates",
+      "evidence": [
+        "S3"
+      ]
+    },
+    {
+      "id": "r7",
+      "source": "ERK",
+      "target": "DUSP6",
+      "verb": "upregulates",
+      "evidence": [
+        "S3"
+      ]
+    },
+    {
+      "id": "r8",
+      "source": "DUSP6",
+      "target": "ERK",
+      "verb": "dephosphorylates",
+      "evidence": [
+        "S3"
+      ],
+      "feedback": true
+    },
+    {
+      "id": "r9",
+      "source": "SPRY",
+      "target": "RAS",
+      "verb": "inhibits",
+      "evidence": [
+        "S3"
+      ]
+    },
+    {
+      "id": "r10",
+      "source": "EGFR",
+      "target": "EGFR",
+      "verb": "phosphorylates",
+      "evidence": [
+        "S2"
+      ],
+      "note": "autophosphorylation"
+    }
+  ],
+  "sources": {
+    "S1": {
+      "kind": "text",
+      "ref": "demo paragraph 1"
+    },
+    "S2": {
+      "kind": "text",
+      "ref": "demo paragraph 2"
+    },
+    "S3": {
+      "kind": "text",
+      "ref": "demo paragraph 3"
+    }
+  },
+  "unknowns": [
+    {
+      "statement": "ERK -> FOS direction assumed from canonical MAPK signalling",
+      "why": "demo text states association only"
+    }
+  ]
+}

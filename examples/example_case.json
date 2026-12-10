@@ -1,0 +1,28 @@
+{
+  "_note": "EXAMPLE input only. Synthetic, written for this skill's documentation; it is not a case result and not a real dataset.",
+  "case_id": "EXAMPLE-001",
+  "title": "EXAMPLE - RTK to transcription",
+  "output_contract": {
+    "editable_source": "figure.svg",
+    "exports": ["figure.pdf", "figure.png"],
+    "result": "result.json",
+    "provenance": "per-element source ids"
+  },
+  "materials": [
+    {
+      "id": "S1",
+      "kind": "text",
+      "text": "Synthetic paragraph 1: EGF binds EGFR at the cell surface."
+    },
+    {
+      "id": "S2",
+      "kind": "text",
+      "text": "Synthetic paragraph 2: ligand-bound EGFR recruits GRB2 and SOS1, activates RAS and then ERK1/2."
+    },
+    {
+      "id": "S3",
+      "kind": "text",
+      "text": "Synthetic paragraph 3: ERK1/2 induces FOS and DUSP6; DUSP6 dephosphorylates ERK1/2 as a negative feedback loop; SPRY2 inhibits RAS."
+    }
+  ]
+}

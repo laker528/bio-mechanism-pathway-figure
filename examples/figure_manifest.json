@@ -1,0 +1,194 @@
+{
+  "figure": {
+    "canvas_px": [
+      1180.0,
+      900
+    ],
+    "dpi": 300,
+    "print_mm": 233.64000000000001,
+    "print_size_mm": [
+      233.6,
+      178.2
+    ]
+  },
+  "svg": {
+    "path": "bohrium\\skill-biofig\\examples\\figure.svg",
+    "bytes": 34051,
+    "layers": [
+      "background",
+      "title",
+      "compartments",
+      "edges",
+      "nodes",
+      "legend",
+      "footer"
+    ],
+    "primitives": 277,
+    "sha1": "ac796768927f68de77d72378262da659245e8414",
+    "text_nodes": 50
+  },
+  "pdf": {
+    "path": "bohrium\\skill-biofig\\examples\\figure.pdf",
+    "backend": "pymupdf-svg",
+    "bytes": 110718,
+    "sha1": "ea1a44b9b593b3e2b3bf2855a9750f80a0f04ce3",
+    "attempts": [
+      {
+        "backend": "cairosvg",
+        "ok": false,
+        "error": "ModuleNotFoundError: No module named 'cairosvg'"
+      },
+      {
+        "backend": "inkscape",
+        "ok": false,
+        "error": "RuntimeError: inkscape not found"
+      },
+      {
+        "backend": "rsvg-convert",
+        "ok": false,
+        "error": "RuntimeError: rsvg-convert not found"
+      },
+      {
+        "backend": "pymupdf",
+        "ok": true,
+        "error": null
+      }
+    ],
+    "warnings": [],
+    "page_pt": [
+      662.17,
+      505.13
+    ]
+  },
+  "png": null,
+  "pdf_error": null,
+  "layout": {
+    "columns": 7,
+    "edges": [
+      {
+        "id": "r1",
+        "from": "EGF",
+        "to": "EGFR",
+        "semantic": "binding",
+        "feedback": false
+      },
+      {
+        "id": "r2",
+        "from": "EGFR",
+        "to": "GRB2",
+        "semantic": "activation",
+        "feedback": false
+      },
+      {
+        "id": "r3",
+        "from": "GRB2",
+        "to": "SOS",
+        "semantic": "activation",
+        "feedback": false
+      },
+      {
+        "id": "r4",
+        "from": "SOS",
+        "to": "RAS",
+        "semantic": "activation",
+        "feedback": false
+      },
+      {
+        "id": "r5",
+        "from": "RAS",
+        "to": "ERK",
+        "semantic": "activation",
+        "feedback": false
+      },
+      {
+        "id": "r6",
+        "from": "ERK",
+        "to": "FOS",
+        "semantic": "activation",
+        "feedback": false
+      },
+      {
+        "id": "r7",
+        "from": "ERK",
+        "to": "DUSP6",
+        "semantic": "activation",
+        "feedback": false
+      },
+      {
+        "id": "r8",
+        "from": "DUSP6",
+        "to": "ERK",
+        "semantic": "modification",
+        "feedback": true
+      },
+      {
+        "id": "r9",
+        "from": "SPRY",
+        "to": "RAS",
+        "semantic": "inhibition",
+        "feedback": false
+      },
+      {
+        "id": "r10",
+        "from": "EGFR",
+        "to": "EGFR",
+        "semantic": "modification",
+        "feedback": false
+      }
+    ],
+    "nodes": [
+      {
+        "id": "EGF",
+        "layer": 0,
+        "compartment": "extracellular"
+      },
+      {
+        "id": "EGFR",
+        "layer": 1,
+        "compartment": "membrane"
+      },
+      {
+        "id": "GRB2",
+        "layer": 2,
+        "compartment": "cytosol"
+      },
+      {
+        "id": "SOS",
+        "layer": 3,
+        "compartment": "cytosol"
+      },
+      {
+        "id": "RAS",
+        "layer": 4,
+        "compartment": "cytosol"
+      },
+      {
+        "id": "ERK",
+        "layer": 5,
+        "compartment": "cytosol"
+      },
+      {
+        "id": "FOS",
+        "layer": 6,
+        "compartment": "nucleus"
+      },
+      {
+        "id": "DUSP6",
+        "layer": 6,
+        "compartment": "nucleus"
+      },
+      {
+        "id": "SPRY",
+        "layer": 0,
+        "compartment": "cytosol"
+      }
+    ],
+    "issues": [
+      {
+        "level": "warning",
+        "code": "self_loop",
+        "detail": "relation r10 links EGFR to itself; drawn as a self-loop tag, not an edge"
+      }
+    ]
+  }
+}

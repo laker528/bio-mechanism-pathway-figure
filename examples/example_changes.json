@@ -1,0 +1,5 @@
+[
+  {"target": "ent-FOS", "text": "FOSB", "note": "EXAMPLE edit: symbol corrected against the material"},
+  {"target": "rel-r9", "text": "reduces", "note": "EXAMPLE edit: verb normalised, geometry unchanged"},
+  {"target": "title", "text": "EXAMPLE - RTK to transcription (edited)"}
+]
