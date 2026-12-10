@@ -33,7 +33,7 @@ regulates FOS") become `unknown` unless another sentence fixes the order.
 
 ## 3. Relation decisions
 
-1. Take the verb from the sentence; look it up in `relation_lexicon.tsv`.
+1. Take the verb from the sentence; look it up in `relation_lexicon.md`.
 2. If the verb maps to a semantic, use it. Record `confidence`:
    `direct` for an assay in the material, `indirect` for an inference the
    material draws, `low` when the material hedges ("may", "is proposed to").

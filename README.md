@@ -24,10 +24,11 @@ them, and validates that the drawn file still says what the spec says.
 
 ## Install
 
-No third-party packages are required; Python 3.8+ standard library only.
+Python 3.8+ standard library only for the SVG and the built-in PDF writer. A PNG
+preview needs one rasterizer; without one the run reports `png: null` instead of
+writing a file.
 
 ```bash
-# optional, improves PDF/PNG fidelity
 pip install cairosvg pymupdf      # or install inkscape / rsvg-convert
 ```
 

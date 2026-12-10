@@ -12,9 +12,11 @@ renders one editable source into SVG + PDF + PNG from a single primitive list.
 Every arrow type, compartment and legend entry is generated from the same data,
 so the picture cannot contradict its legend.
 
-Output contract per case: `figure.svg` (editable), `figure.pdf`, `figure.png`,
-`result.json`, `figure_checks.json`, `figure_manifest.json`, plus `spec.json`
-(the machine-readable edge list behind the picture).
+Output contract per case: `figure.svg` (editable), `figure.pdf`, `figure.png`
+(from the export ladder; `result.json` and the manifest name the backend, and a
+missing rasterizer is recorded as a limit), `result.json`, `figure_checks.json`,
+`figure_manifest.json`, plus `spec.json` (the machine-readable edge list behind
+the picture).
 
 ## 0. Locate the skill and the inputs
 
@@ -48,7 +50,7 @@ record one relation; for each participant, one entity. Follow
   process. A gene and its protein are two entities; the gene label is italic,
   the protein upright, so a reader cannot merge them.
 * **Verb to semantics** — map the material's own verb through
-  `references/relation_lexicon.tsv`. `promotes/induces/recruits` -> activation,
+  `references/relation_lexicon.md`. `promotes/induces/recruits` -> activation,
   `inhibits/suppresses/blocks` -> inhibition (T-bar), `binds/associates` ->
   binding (no head), `phosphorylates/ubiquitinates` -> modification (dashed +
   moiety badge), `transports/translocates` -> transport, `converts/catalyzes` ->
@@ -121,8 +123,9 @@ python3 "$SKILL/scripts/biofig.py" all \
 
 `all` writes the SVG, PDF, PNG, `figure_manifest.json`, `figure_checks.json` and
 `result.json` in one pass. The PDF/PNG come from a backend ladder
-(cairosvg -> inkscape -> rsvg-convert -> pymupdf -> built-in writer); the
-manifest records which backend ran. Re-run `validate` after any spec change:
+(cairosvg -> inkscape -> rsvg-convert -> pymupdf, then the built-in PDF writer);
+the manifest records which backend ran, and `png: null` with a limit entry when
+no rasterizer exists. Re-run `validate` after any spec change:
 
 ```bash
 python3 "$SKILL/scripts/biofig.py" validate --spec /app/work/spec.json --out /app/output --verbose
@@ -172,8 +175,8 @@ content.
 | `case.json` missing or unreadable | Say so; render nothing; `status: failed` with the reason in `limits`. |
 | Material gives no direction | `unknown` semantic + `unknowns[]` entry; do not default to activation. |
 | Same symbol used for gene and protein | Two entities, italic vs upright, distinct ids (`gene:FOS`, `protein:FOS`). |
-| Verb absent from the lexicon | Normalise with `references/relation_lexicon.tsv`; if still ambiguous, `unknown`. |
-| No PDF/PNG backend in the runtime | The built-in writers still produce both; the manifest records the fallback, and `limits` says so. |
+| Verb absent from the lexicon | Normalise with `references/relation_lexicon.md`; if still ambiguous, `unknown`. |
+| No rasterizer in the runtime (no cairosvg, inkscape, rsvg-convert, pymupdf) | The built-in writer still produces the vector PDF with live text. No PNG is written: `result.json` records `png: null`, `limits` says so, and the SVG/PDF stand as the deliverables. |
 | Canvas too dense (>34 entities) | Split into panels or enlarge `figure.width_px`/`height_px`; `figure_density` warns. |
 | Non-Latin labels | SVG keeps them; the built-in PDF writer transliterates. Prefer cairosvg/pymupdf when present and state the backend. |
 | Export produces no text layer | `pdf_live_text` warns; keep the SVG as the editable source of record. |
